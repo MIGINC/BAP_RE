@@ -21,5 +21,5 @@ Sizes are bytes; `var` = up to the size.
 | 0x18 | PDCTrailerHitched | Property | int8 | 1 | 0 |
 | 0x19 | PDCSystemOnOff | Property | int8 | 1 | 1 |
 | 0x1A | PDCAutoActivation | Property | fixedByteSequence | 2 | 2 |
-| 0x1B | Fct_1B | Property | fixedByteSequence | 4 | 0 |
-| 0x1C | Fct_1C | Property | fixedByteSequence | 4 | 0 |
+| 0x1B | PDCDistanceRight | Property | fixedByteSequence | 4 | 0 |
+| 0x1C | PDCDistanceLeft | Property | fixedByteSequence | 4 | 0 |

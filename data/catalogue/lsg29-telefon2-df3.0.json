@@ -1,0 +1,215 @@
+{
+  "lsg": 41,
+  "lsg_name": "Telefon2",
+  "df": "3.0",
+  "functions": [
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "MobileServiceSupport",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 17,
+      "name": "MissedCallIndication",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 4,
+      "variable": false
+    },
+    {
+      "fct": 18,
+      "name": "MissedCalls",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 738,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 19,
+      "name": "ReceivedCalls",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 738,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 20,
+      "name": "DialedNumbers",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 738,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 21,
+      "name": "CallStackDeleteAll",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 22,
+      "name": "PbState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 23,
+      "name": "Phonebook",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 1545,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 24,
+      "name": "PbSpeller",
+      "class": "Method",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 51,
+      "variable": false
+    },
+    {
+      "fct": 25,
+      "name": "VoiceMailboxNumber",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 40,
+      "rx_size": 40,
+      "variable": true
+    },
+    {
+      "fct": 26,
+      "name": "PbStartDownload",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 27,
+      "name": "SMSState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 4,
+      "variable": false
+    },
+    {
+      "fct": 28,
+      "name": "SMSFlash",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 480,
+      "rx_size": 480,
+      "variable": true
+    },
+    {
+      "fct": 29,
+      "name": "SMSReceived",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 947,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 30,
+      "name": "SMSTemplate",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 535,
+      "rx_size": 535,
+      "variable": true
+    },
+    {
+      "fct": 32,
+      "name": "SMSSend",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 841,
+      "variable": true
+    },
+    {
+      "fct": 33,
+      "name": "SMSCopyToMobile",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 3,
+      "variable": false
+    },
+    {
+      "fct": 34,
+      "name": "SMSDeleteAll",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 1,
+      "variable": false
+    }
+  ],
+  "records": {}
+}

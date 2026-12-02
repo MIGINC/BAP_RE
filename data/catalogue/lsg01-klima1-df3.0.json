@@ -194,7 +194,7 @@
     },
     {
       "fct": 30,
-      "name": "AirconAirDistributionZone1_AirconAirVolumeZone1",
+      "name": "AirconAirDistributionZone1",
       "class": "Property",
       "type": "fixedByteSequence",
       "tx_size": 4,
@@ -248,7 +248,7 @@
     },
     {
       "fct": 36,
-      "name": "AirconAirDistributionZone2_AirconAirVolumeZone2",
+      "name": "AirconAirDistributionZone2",
       "class": "Property",
       "type": "fixedByteSequence",
       "tx_size": 4,

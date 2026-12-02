@@ -15,4 +15,4 @@ Sizes are bytes; `var` = up to the size. **Sim** = simulated at the application 
 | 0x11 | HybridCharge | Property | int8 | 1 | 0 | yes |
 | 0x12 | Fct_12 | Property | int8 | 1 | 0 |  |
 | 0x13 | HybridRecoveredEnergy | Property | int8 | 1 | 0 | yes |
-| 0x14 | Fct_14 | Property | fixedByteSequence | 2 | 0 |  |
+| 0x14 | HybridTargetRange | Property | fixedByteSequence | 2 | 0 |  |

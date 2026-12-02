@@ -158,7 +158,7 @@
     },
     {
       "fct": 27,
-      "name": "Fct_1B",
+      "name": "PDCDistanceRight",
       "class": "Property",
       "type": "fixedByteSequence",
       "tx_size": 4,
@@ -167,7 +167,7 @@
     },
     {
       "fct": 28,
-      "name": "Fct_1C",
+      "name": "PDCDistanceLeft",
       "class": "Property",
       "type": "fixedByteSequence",
       "tx_size": 4,

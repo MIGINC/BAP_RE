@@ -108,7 +108,7 @@
     },
     {
       "fct": 20,
-      "name": "Fct_14",
+      "name": "HybridTargetRange",
       "class": "Property",
       "type": "fixedByteSequence",
       "tx_size": 2,
