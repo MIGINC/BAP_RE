@@ -1,0 +1,305 @@
+{
+  "lsg": 40,
+  "lsg_name": "Telefon",
+  "df": "3.0",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 224,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "MobileServiceSupport",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 17,
+      "name": "UserList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 525,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 18,
+      "name": "ActiveUser",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 130,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 19,
+      "name": "RegisterState",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 20,
+      "name": "LockState",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 21,
+      "name": "PhoneEnable",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 21,
+      "variable": true
+    },
+    {
+      "fct": 22,
+      "name": "NetworkProvider",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 40,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 23,
+      "name": "SignalQuality",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 24,
+      "name": "NetInfo",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 25,
+      "name": "LineState",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 26,
+      "name": "CallState",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 27,
+      "name": "CallInfo",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 985,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 28,
+      "name": "DialNumber",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 190,
+      "variable": true
+    },
+    {
+      "fct": 29,
+      "name": "HangupCall",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 30,
+      "name": "AcceptCall",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 31,
+      "name": "CallHold",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 32,
+      "name": "ResumeCall",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 33,
+      "name": "HandsFreeOnOff",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 34,
+      "name": "MicroMuteOnOff",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 36,
+      "name": "SendDTMF",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 40,
+      "variable": true
+    },
+    {
+      "fct": 38,
+      "name": "MPReleaseActiveCallAcceptWaitingCall",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 39,
+      "name": "MPSwap",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 40,
+      "name": "MPCallHoldAcceptWaitingCall",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 43,
+      "name": "CCJoin",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 44,
+      "name": "CCSplit",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 45,
+      "name": "Keypad",
+      "class": "Property",
+      "type": "uint8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 48,
+      "name": "RestoreFactorySettings",
+      "class": "Method",
+      "type": "void",
+      "tx_size": 0,
+      "rx_size": 1,
+      "variable": false
+    }
+  ],
+  "records": {}
+}
