@@ -1,0 +1,269 @@
+{
+  "lsg": 55,
+  "lsg_name": "ENI",
+  "df": "3.6",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 3972,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 13,
+      "name": "FSG_Control",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "DestinationsList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 589,
+      "rx_size": 587,
+      "variable": true
+    },
+    {
+      "fct": 17,
+      "name": "DestinationListASGCapacity",
+      "class": "Property",
+      "type": "int16",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 18,
+      "name": "TriggerRemoteProcess",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 347,
+      "variable": false
+    },
+    {
+      "fct": 19,
+      "name": "RemoteProcessCommands",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 20,
+      "name": "RemoteProcessState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 21,
+      "name": "UserList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 740,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 22,
+      "name": "ServiceList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 173,
+      "rx_size": 172,
+      "variable": true
+    },
+    {
+      "fct": 23,
+      "name": "ActiveMonitorings",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 24,
+      "name": "PrivacySetup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 25,
+      "name": "AlertList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 416,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 26,
+      "name": "MobileDeviceKeyCount",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 27,
+      "name": "VTANDataEncrypted",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 700,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 28,
+      "name": "OnlineUpdateState_Deprecated",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 3128,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 29,
+      "name": "ConnectionState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 30,
+      "name": "ChallengeData",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 662,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 31,
+      "name": "FoDList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 325,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 32,
+      "name": "FoDState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 33,
+      "name": "ActiveTrip",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 31,
+      "rx_size": 31,
+      "variable": true
+    },
+    {
+      "fct": 34,
+      "name": "OLBSettings",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 6,
+      "variable": false
+    },
+    {
+      "fct": 35,
+      "name": "OLBTripList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 3029,
+      "rx_size": 3028,
+      "variable": true
+    },
+    {
+      "fct": 36,
+      "name": "CurrentOnlineUpdateState",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 45,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 37,
+      "name": "OnlineUpdateList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 3108,
+      "rx_size": 3107,
+      "variable": true
+    }
+  ],
+  "records": {}
+}

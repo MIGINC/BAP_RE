@@ -1,0 +1,422 @@
+{
+  "lsg": 50,
+  "lsg_name": "Navigation",
+  "df": "4.4",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 1055,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "CompassInfo",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 17,
+      "name": "RG_Status",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 18,
+      "name": "DistanceToNextManeuver",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 19,
+      "name": "CurrentPositionInfo",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 97,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 20,
+      "name": "TurnToInfo",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 107,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 21,
+      "name": "DistanceToDestination",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 22,
+      "name": "TimeToDestination",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 23,
+      "name": "ManeuverDescriptor",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 60,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 24,
+      "name": "LaneGuidance",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 181,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 25,
+      "name": "TMCinfo",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 252,
+      "rx_size": 252,
+      "variable": true
+    },
+    {
+      "fct": 26,
+      "name": "MagnetFieldZone",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 27,
+      "name": "Calibration",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 28,
+      "name": "ASG_Capabilities",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 29,
+      "name": "LastDest_List",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 401,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 30,
+      "name": "FavoriteDest_List",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 401,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 31,
+      "name": "PreferredDest_List",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 32,
+      "name": "NavBook",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 504,
+      "rx_size": 6,
+      "variable": true
+    },
+    {
+      "fct": 33,
+      "name": "Address_List",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 1039,
+      "rx_size": 9,
+      "variable": true
+    },
+    {
+      "fct": 34,
+      "name": "RG_ActDeact",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 3,
+      "variable": false
+    },
+    {
+      "fct": 35,
+      "name": "RepeatLastNavAnnouncement",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 36,
+      "name": "VoiceGuidance",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 37,
+      "name": "FunctionSynchronisation",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 38,
+      "name": "InfoStates",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 39,
+      "name": "ActiveRgType",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 40,
+      "name": "TrafficBlock_Indication",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 41,
+      "name": "GetNextListPos",
+      "class": "Method",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 42,
+      "name": "NbSpeller",
+      "class": "Method",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 52,
+      "variable": false
+    },
+    {
+      "fct": 43,
+      "name": "MapColorAndType",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 4,
+      "variable": false
+    },
+    {
+      "fct": 44,
+      "name": "MapViewAndOrientation",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 7,
+      "variable": true
+    },
+    {
+      "fct": 45,
+      "name": "MapScale",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 6,
+      "variable": false
+    },
+    {
+      "fct": 46,
+      "name": "DestinationInfo",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 405,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 47,
+      "name": "Altitude",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 48,
+      "name": "OnlineNavigationState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 49,
+      "name": "Exitview",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 50,
+      "name": "SemidynamicRouteGuidance",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 16,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 51,
+      "name": "POI_Search",
+      "class": "Method",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 52,
+      "name": "POI_List",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 1829,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 53,
+      "name": "FSG_Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 54,
+      "name": "Map_Presentation",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 55,
+      "name": "ManeuverState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 56,
+      "name": "ETC_Status",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 0,
+      "variable": false
+    }
+  ],
+  "records": {}
+}

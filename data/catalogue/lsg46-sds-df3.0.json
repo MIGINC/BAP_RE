@@ -1,0 +1,107 @@
+{
+  "lsg": 70,
+  "lsg_name": "SDS",
+  "df": "3.0",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 136,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "ASG_Capabilities",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 6,
+      "variable": false
+    },
+    {
+      "fct": 17,
+      "name": "SDS_ContextState",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 98,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 18,
+      "name": "CommandList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 269,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 19,
+      "name": "ResultList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 180,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 20,
+      "name": "InfoStates",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    }
+  ],
+  "records": {}
+}
