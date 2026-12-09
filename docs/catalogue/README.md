@@ -38,14 +38,16 @@ What an ASG writes back is on its own page: [ASG requests (MIB2)](asg-requests-m
 | 0x20 | Sitz2 | [4.0](lsg20-sitz2-df4.0.md) (7), [4.5](lsg20-sitz2-df4.5.md) (7) | Untested |
 | 0x21 | VZA | [3.0](lsg21-vza-df3.0.md) (11), [3.3](lsg21-vza-df3.3.md) (11), [3.4](lsg21-vza-df3.4.md) (11), [4.3](lsg21-vza-df4.3.md) (15) | Tested with cluster, Logged in car |
 | 0x22 | MKE | [3.0](lsg22-mke-df3.0.md) (8) | Tested with cluster |
-| 0x28 | Telefon | [3.0](lsg28-telefon-df3.0.md) (33) | Untested |
-| 0x29 | Telefon2 | [3.0](lsg29-telefon2-df3.0.md) (23) | Untested |
+| 0x28 | Telefon | [3.0](lsg28-telefon-df3.0.md) (33), [4.3](lsg28-telefon-df4.3.md) (51) | Untested |
+| 0x29 | Telefon2 | [3.0](lsg29-telefon2-df3.0.md) (23), [4.1](lsg29-telefon2-df4.1.md) (17) | Untested |
 | 0x2B | UHV_SecondaryDisplay | [3.1](lsg2B-uhv_secondarydisplay-df3.1.md) (13) | Tested with cluster, Logged in car |
 | 0x2D | Amplifier | [3.0](lsg2D-amplifier-df3.0.md) (23), [3.1](lsg2D-amplifier-df3.1.md) (31) | Tested with cluster |
 | 0x2F | MDI | [3.0](lsg2F-mdi-df3.0.md) (28) | Untested |
 | 0x30 | MDI_02 | [3.1](lsg30-mdi_02-df3.1.md) (28) | Untested |
-| 0x31 | Audio | [3.1](lsg31-audio-df3.1.md) (23) | Tested with cluster, Logged in car |
-| 0x32 | Navigation | [3.0](lsg32-navigation-df3.0.md) (17) | Tested with cluster, Logged in car |
+| 0x31 | Audio | [3.1](lsg31-audio-df3.1.md) (23), [4.4](lsg31-audio-df4.4.md) (43) | Tested with cluster, Logged in car |
+| 0x32 | Navigation | [3.0](lsg32-navigation-df3.0.md) (17), [4.4](lsg32-navigation-df4.4.md) (46) | Tested with cluster, Logged in car |
 | 0x33 | eCall | [3.5](lsg33-ecall-df3.5.md) (20), [3.6](lsg33-ecall-df3.6.md) (20) | Simulated (application layer) |
-| 0x37 | ENI | [3.3](lsg37-eni-df3.3.md) (16) | Untested |
+| 0x37 | ENI | [3.3](lsg37-eni-df3.3.md) (16), [3.6](lsg37-eni-df3.6.md) (29) | Untested |
+| 0x39 | RangeData | [3.0](lsg39-rangedata-df3.0.md) (16) | Untested |
 | 0x3A | PedAssist | [3.1](lsg3A-pedassist-df3.1.md) (9) | Untested |
+| 0x46 | SDS | [3.0](lsg46-sds-df3.0.md) (11) | Untested |

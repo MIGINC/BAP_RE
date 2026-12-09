@@ -1,0 +1,467 @@
+{
+  "lsg": 40,
+  "lsg_name": "Telefon",
+  "df": "4.3",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 1385,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "MobileServiceSupport",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 17,
+      "name": "ActiveUser",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 50,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 18,
+      "name": "RegisterState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 19,
+      "name": "LockState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 20,
+      "name": "NetworkProvider",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 82,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 21,
+      "name": "SignalQuality",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 22,
+      "name": "CallState",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 16,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 23,
+      "name": "CallInfo",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 994,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 24,
+      "name": "CallDurationSync",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 14,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 25,
+      "name": "DisconnectReason",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 26,
+      "name": "DialNumber",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 191,
+      "variable": false
+    },
+    {
+      "fct": 27,
+      "name": "DialService",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 28,
+      "name": "ConfirmEmergencyCall",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 29,
+      "name": "HangupCall",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 30,
+      "name": "AcceptCall",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 31,
+      "name": "CallHold",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 32,
+      "name": "ResumeCall",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 33,
+      "name": "HandsFreeOnOff",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 34,
+      "name": "MicroMuteOnOff",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 35,
+      "name": "MPRelActiveCallAcceptWC",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 36,
+      "name": "MPSwap",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 37,
+      "name": "MPCallHoldAcceptWC",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 38,
+      "name": "MPRelAllCallsAcceptWC",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 39,
+      "name": "MPSetWaitingCallOnHold",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 40,
+      "name": "CCJoin",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 41,
+      "name": "CCSplit",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 42,
+      "name": "Keypad",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 43,
+      "name": "MobileBatteryLevel",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 44,
+      "name": "DataConnectionIndication",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 9,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 45,
+      "name": "MissedCallIndication",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 4,
+      "variable": false
+    },
+    {
+      "fct": 46,
+      "name": "MissedCalls",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 607,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 47,
+      "name": "ReceivedCalls",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 607,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 48,
+      "name": "DialedNumbers",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 607,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 49,
+      "name": "CombinedNumbers",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 607,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 50,
+      "name": "CallStackDeleteAll",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 51,
+      "name": "PbState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 52,
+      "name": "Phonebook",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 525,
+      "rx_size": 6,
+      "variable": true
+    },
+    {
+      "fct": 53,
+      "name": "PbSpeller",
+      "class": "Method",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 51,
+      "variable": false
+    },
+    {
+      "fct": 54,
+      "name": "GetNextListPos",
+      "class": "Method",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 5,
+      "variable": true
+    },
+    {
+      "fct": 55,
+      "name": "SMSState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 4,
+      "variable": false
+    },
+    {
+      "fct": 56,
+      "name": "RingToneMuteOnOff",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 57,
+      "name": "AutomaticRedial",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 58,
+      "name": "AutomaticRedialExtendedInfo",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 144,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 59,
+      "name": "SupportedServiceNumbers",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 60,
+      "name": "FavoriteList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 583,
+      "rx_size": 152,
+      "variable": true
+    }
+  ],
+  "records": {}
+}
