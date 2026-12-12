@@ -18,4 +18,4 @@ Sizes are bytes; `var` = up to the size.
 | 0x14 | HUDRotationAdjustment | Property | fixedByteSequence | 2 | 2 |
 | 0x15 | COLOURDESIGN/COLOUR | Property | fixedByteSequence | 6 | 0 |
 | 0x16 | HUDColour | Property | fixedByteSequence | 2 | 2 |
-| 0x17 | Fct_17 | Property | fixedByteSequence | 2 | 2 |
+| 0x17 | HUDLicense | Property | fixedByteSequence | 2 | 2 |

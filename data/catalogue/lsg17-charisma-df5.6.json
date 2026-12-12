@@ -1,0 +1,170 @@
+{
+  "lsg": 23,
+  "lsg_name": "Charisma",
+  "df": "5.6",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 69,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 13,
+      "name": "FSG_Control",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "ProfileConfiguration",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 95,
+      "rx_size": 94,
+      "variable": true
+    },
+    {
+      "fct": 17,
+      "name": "ActiveProfile",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 18,
+      "name": "DP_Presentation",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 19,
+      "name": "Trailer",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 3,
+      "variable": false
+    },
+    {
+      "fct": 20,
+      "name": "ProfilesModification",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 11,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 21,
+      "name": "ProgrammableButtonControl",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 22,
+      "name": "SetupOperationMode",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 23,
+      "name": "OperationModeModification",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 10,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 24,
+      "name": "ProfilesModification2",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 25,
+      "name": "ProfileConfiguration_Extended",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 185,
+      "rx_size": 184,
+      "variable": true
+    },
+    {
+      "fct": 26,
+      "name": "Fct_1A",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    }
+  ],
+  "records": {}
+}

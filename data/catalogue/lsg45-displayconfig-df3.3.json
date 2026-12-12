@@ -1,0 +1,215 @@
+{
+  "lsg": 69,
+  "lsg_name": "DisplayConfig",
+  "df": "3.3",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 133,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 13,
+      "name": "DCSetFactoryDefault",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "DCBrightness",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 17,
+      "name": "DCVolume",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 18,
+      "name": "DCElementContentSelectionList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 65,
+      "rx_size": 64,
+      "variable": true
+    },
+    {
+      "fct": 19,
+      "name": "DCDisplay1Setup",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 21,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 20,
+      "name": "DCDisplay1MainSelection",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 5,
+      "variable": false
+    },
+    {
+      "fct": 21,
+      "name": "DCDisplay2Setup",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 21,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 22,
+      "name": "DCDisplay2MainSelection",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 5,
+      "variable": false
+    },
+    {
+      "fct": 23,
+      "name": "DCDisplay3Setup",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 21,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 24,
+      "name": "DCDisplay3MainSelection",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 5,
+      "variable": false
+    },
+    {
+      "fct": 25,
+      "name": "DCAdditionalInstrumentSetup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 3,
+      "variable": false
+    },
+    {
+      "fct": 26,
+      "name": "DCAdditionalInstrument2Setup",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 27,
+      "name": "DCDisplayPresetsList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 665,
+      "rx_size": 664,
+      "variable": true
+    },
+    {
+      "fct": 28,
+      "name": "DCDisplayDependencySetup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 4,
+      "variable": false
+    },
+    {
+      "fct": 29,
+      "name": "DCActiveDisplayPreset",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 30,
+      "name": "DCDisplayViewConfiguration",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 4,
+      "variable": false
+    },
+    {
+      "fct": 31,
+      "name": "DCLEDConfiguration",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 6,
+      "variable": false
+    }
+  ],
+  "records": {}
+}

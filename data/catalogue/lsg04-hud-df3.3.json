@@ -131,7 +131,7 @@
     },
     {
       "fct": 23,
-      "name": "Fct_17",
+      "name": "HUDLicense",
       "class": "Property",
       "type": "fixedByteSequence",
       "tx_size": 2,

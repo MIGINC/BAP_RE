@@ -1,0 +1,494 @@
+{
+  "lsg": 15,
+  "lsg_name": "BC",
+  "df": "6.7",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 302,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 13,
+      "name": "BcSetFactoryDefault",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "MFA_MenueSetup",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 7,
+      "variable": true
+    },
+    {
+      "fct": 17,
+      "name": "resetBCMenue",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 18,
+      "name": "BCSpeedWarning",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 3,
+      "variable": false
+    },
+    {
+      "fct": 19,
+      "name": "BCGearRecommendation",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 20,
+      "name": "BCRearSeatbeltWarning",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 21,
+      "name": "CurrentConsumption",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 22,
+      "name": "BCCurrentRange1_BCCurrentRange2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 23,
+      "name": "BCTotalDistance",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 24,
+      "name": "BCShortTermGeneral",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 18,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 25,
+      "name": "BCLongTermGeneral",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 18,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 26,
+      "name": "BCCycleGeneral",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 18,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 27,
+      "name": "BCConsumerDisplay_BCLifeTipsDisplay_BCVZADisplay",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 4,
+      "variable": false
+    },
+    {
+      "fct": 28,
+      "name": "BCTankLevel1_BCTankLevel2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 29,
+      "name": "BCRefuelVolume1_BCRefuelVolume2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 30,
+      "name": "BCIndications",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 31,
+      "name": "VehicleStateList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 360,
+      "rx_size": 6,
+      "variable": true
+    },
+    {
+      "fct": 32,
+      "name": "BCOutsideTemperature",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 33,
+      "name": "BCStatisticsDistanceAC1_BCStatisticsDistanceAC2",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 34,
+      "name": "BCStatisticsDistanceRE",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 35,
+      "name": "BCStatisticsDistanceZE",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 36,
+      "name": "BCStatisticsTimeAC1_BCStatisticsTimeAC2",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 37,
+      "name": "BCStatisticsTimeRE",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 38,
+      "name": "BCStatisticsTimeZE",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 39,
+      "name": "BCStatisticsDistanceCurrentIntervalAC1_BCStatisticsDistanceCurrentIntervalAC2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 40,
+      "name": "BCStatisticsDistanceCurrentIntervalRE",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 41,
+      "name": "BCStatisticsDistanceCurrentIntervalZE",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 42,
+      "name": "BCStatisticsTimeCurrentPeriodAC1_BCStatisticsTimeCurrentPeriodAC2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 43,
+      "name": "BCStatisticsTimeCurrentPeriodRE",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 44,
+      "name": "BCStatisticsTimeCurrentPeriodZE",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 45,
+      "name": "BCStatisticsConfig",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 3,
+      "variable": false
+    },
+    {
+      "fct": 46,
+      "name": "resetBCStatistics",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 47,
+      "name": "RDMaxRange1_RDMaxRange2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 48,
+      "name": "RDResidualEnergy1_RDResidualEnergy2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 49,
+      "name": "RDConsumptionMotorway1_RDConsumptionMotorway2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 50,
+      "name": "RDConsumptionHighway1_RDConsumptionHighway2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 51,
+      "name": "RDConsumptionCountryRoad1_RDConsumptionCountryRoad2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 52,
+      "name": "RDConsumptionDistrictRoad1_RDConsumptionDistrictRoad2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 53,
+      "name": "RDConsumptionLocalRoad1_RDConsumptionLocalRoad2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 54,
+      "name": "RDConsumptionRuralRoad1_RDConsumptionRuralRoad2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 55,
+      "name": "RDConsumptionUnclassifiedRoad1_RDConsumptionUnclassifiedRoad2",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 56,
+      "name": "BCComfortPowerConsumption",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 57,
+      "name": "BCOilTemperatureValue",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 58,
+      "name": "BCCoolantTemperature",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 59,
+      "name": "BCStatisticDistanceEUkm",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 60,
+      "name": "BCStatisticDistanceEUmls",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 61,
+      "name": "BCLongTermAverageConsumption",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 18,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 62,
+      "name": "Fct_3E",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    }
+  ],
+  "records": {}
+}
