@@ -34,6 +34,6 @@ Sizes are bytes; `var` = up to the size.
 | 0x24 | Setup | Property | fixedByteSequence | 2 | 2 |
 | 0x25 | Fct_25 | Property | fixedByteSequence | 6 | 0 |
 | 0x26 | Fct_26 | Array | byteSequence | 285 var | 284 |
-| 0x27 | Fct_27 | Property | fixedByteSequence | 4 | 4 |
-| 0x28 | Fct_28 | Property | fixedByteSequence | 4 | 4 |
+| 0x27 | VPSSwitch2D3D | Property | fixedByteSequence | 4 | 4 |
+| 0x28 | VPSGuidelines | Property | fixedByteSequence | 4 | 4 |
 | 0x29 | Fct_29 | Property | fixedByteSequence | 3 | 0 |

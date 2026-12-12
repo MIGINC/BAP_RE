@@ -1,0 +1,278 @@
+{
+  "lsg": 37,
+  "lsg_name": "BatteryControl",
+  "df": "4.4",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 122,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 13,
+      "name": "BatteryControlSetFactoryDefault",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "Fct_10",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 17,
+      "name": "BatteryControlChargeState",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 9,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 18,
+      "name": "Fct_12",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 19,
+      "name": "BatteryControlTimerState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 20,
+      "name": "BatteryControlTimer1",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 21,
+      "name": "BatteryControlTimer2",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 22,
+      "name": "BatteryControlTimer3",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 23,
+      "name": "BatteryControlTimer4",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 8,
+      "variable": true
+    },
+    {
+      "fct": 24,
+      "name": "BatteryControlImmediately",
+      "class": "Method",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 25,
+      "name": "BatteryControlProfileList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 333,
+      "rx_size": 86,
+      "variable": true
+    },
+    {
+      "fct": 26,
+      "name": "BatteryControlPowerProvider",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 531,
+      "rx_size": 137,
+      "variable": true
+    },
+    {
+      "fct": 27,
+      "name": "BatteryControlPastErrorReason",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 28,
+      "name": "BatteryControlPlugDisplayState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 29,
+      "name": "BatteryControlRemainingChargeTime",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 7,
+      "rx_size": 7,
+      "variable": true
+    },
+    {
+      "fct": 30,
+      "name": "BatteryControlLowestMaxCurrent",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 31,
+      "name": "BatteryControlWCConnectionState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 32,
+      "name": "BatteryControlWCChargeState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 4,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 33,
+      "name": "BatteryControlWCDisplayState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 34,
+      "name": "BatteryControlWCSystemState",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 35,
+      "name": "BatteryControlWCPastErrorReason",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 36,
+      "name": "BatteryControlWCTempDeactivation",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 37,
+      "name": "BatteryControlChargingIndication",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 3,
+      "variable": false
+    },
+    {
+      "fct": 38,
+      "name": "BatteryControlChargeModeSelection",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    }
+  ],
+  "records": {}
+}

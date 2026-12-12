@@ -48,4 +48,4 @@ Sizes are bytes; `var` = up to the size.
 | 0x32 | PDCIPAMessage | Property | fixedByteSequence | 2 | 0 |
 | 0x33 | PDCContinueDrivingAssist | Property | fixedByteSequence | 2 | 2 |
 | 0x34 | Fct_34 | Property | fixedByteSequence | 6 | 0 |
-| 0x35 | Fct_35 | Property | fixedByteSequence | 4 | 4 |
+| 0x35 | PDCPLAParksideSelection | Property | fixedByteSequence | 4 | 4 |

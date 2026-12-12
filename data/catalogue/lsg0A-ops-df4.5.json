@@ -401,7 +401,7 @@
     },
     {
       "fct": 53,
-      "name": "Fct_35",
+      "name": "PDCPLAParksideSelection",
       "class": "Property",
       "type": "fixedByteSequence",
       "tx_size": 4,

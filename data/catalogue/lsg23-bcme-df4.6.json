@@ -1,0 +1,161 @@
+{
+  "lsg": 35,
+  "lsg_name": "BCmE",
+  "df": "4.6",
+  "functions": [
+    {
+      "fct": 1,
+      "name": "GetAll",
+      "class": "Cache",
+      "type": "byteSequence",
+      "tx_size": 58,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 2,
+      "name": "BAP-Config",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 3,
+      "name": "FunctionList",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 8,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 4,
+      "name": "HeartBeat",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 13,
+      "name": "BcmeSetFactoryDefault",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 1,
+      "variable": false
+    },
+    {
+      "fct": 14,
+      "name": "FSG-Setup",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 15,
+      "name": "FSG-OperationState",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 16,
+      "name": "BCmEConsumerList",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 24,
+      "rx_size": 3,
+      "variable": true
+    },
+    {
+      "fct": 17,
+      "name": "BCmEConsumption",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 5,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 18,
+      "name": "BCmELiveTip",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 2,
+      "rx_size": 2,
+      "variable": false
+    },
+    {
+      "fct": 19,
+      "name": "BCmEEnergyFlowComfort",
+      "class": "Property",
+      "type": "int8",
+      "tx_size": 1,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 20,
+      "name": "BCmERangeGainTotal",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 3,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 21,
+      "name": "BCmEConsumerListConsumption",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 35,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 22,
+      "name": "BCmEConsumerListRange",
+      "class": "Array",
+      "type": "byteSequence",
+      "tx_size": 75,
+      "rx_size": 4,
+      "variable": true
+    },
+    {
+      "fct": 23,
+      "name": "BCmECurrentRange",
+      "class": "Property",
+      "type": "byteSequence",
+      "tx_size": 13,
+      "rx_size": 0,
+      "variable": true
+    },
+    {
+      "fct": 24,
+      "name": "BCmECurrentRangeSOC",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    },
+    {
+      "fct": 25,
+      "name": "BCmECatalogueRange",
+      "class": "Property",
+      "type": "fixedByteSequence",
+      "tx_size": 6,
+      "rx_size": 0,
+      "variable": false
+    }
+  ],
+  "records": {}
+}
